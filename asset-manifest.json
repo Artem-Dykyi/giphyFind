@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/static/css/main.66063db5.css",
-    "main.js": "/static/js/main.9772ab55.js",
-    "index.html": "/index.html",
-    "main.66063db5.css.map": "/static/css/main.66063db5.css.map",
-    "main.9772ab55.js.map": "/static/js/main.9772ab55.js.map"
+    "main.css": "/giphyFind/static/css/main.66063db5.css",
+    "main.js": "/giphyFind/static/js/main.9772ab55.js",
+    "index.html": "/giphyFind/index.html",
+    "main.66063db5.css.map": "/giphyFind/static/css/main.66063db5.css.map",
+    "main.9772ab55.js.map": "/giphyFind/static/js/main.9772ab55.js.map"
   },
   "entrypoints": [
     "static/css/main.66063db5.css",
